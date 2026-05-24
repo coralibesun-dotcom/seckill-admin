@@ -5,73 +5,58 @@ const timeout = 1000
 
 const adminList = [
   {
-    path: '/level',
+    path: '/admin/goods',
     component: '#',
-    redirect: '/level/menu1/menu1-1/menu1-1-1',
-    name: 'Level',
+    name: 'adminGoods',
     meta: {
-      title: 'router.level',
-      icon: 'carbon:skill-level-advanced'
-    },
-    children: [
-      {
-        path: 'menu1',
-        name: 'Menu1',
-        component: '##',
-        redirect: '/level/menu1/menu1-1/menu1-1-1',
-        meta: {
-          title: 'router.menu1'
-        },
-        children: [
-          {
-            path: 'menu1-1',
-            name: 'Menu11',
-            component: '##',
-            redirect: '/level/menu1/menu1-1/menu1-1-1',
-            meta: {
-              title: 'router.menu11',
-              alwaysShow: true
-            },
-            children: [
-              {
-                path: 'menu1-1-1',
-                name: 'Menu111',
-                component: 'views/Level/Menu111',
-                meta: {
-                  title: 'router.menu111'
-                }
-              }
-            ]
-          },
-          {
-            path: 'menu1-2',
-            name: 'Menu12',
-            component: 'views/Level/Menu12',
-            meta: {
-              title: 'router.menu12'
-            }
-          }
-        ]
-      },
-      {
-        path: 'menu2',
-        name: 'Menu2Demo',
-        component: 'views/Level/Menu2',
-        meta: {
-          title: 'router.menu2'
-        }
-      }
-    ]
+      title: 'router.goods',
+      icon: 'ep:shopping-cart'
+    }
+  },
+  {
+    path: '/admin/activity',
+    component: '#',
+    name: 'adminActivity',
+    meta: {
+      title: 'router.activity',
+      icon: 'ep:flag'
+    }
+  },
+  {
+    path: '/admin/order',
+    component: '#',
+    name: 'adminOrder',
+    meta: {
+      title: 'router.order',
+      icon: 'ep:tickets'
+    }
+  },
+  {
+    path: '/admin/user',
+    component: '#',
+    name: 'adminUser',
+    meta: {
+      title: 'router.user',
+      icon: 'ep:user'
+    }
+  },
+  {
+    path: '/admin/log',
+    component: '#',
+    name: 'adminLog',
+    meta: {
+      title: 'router.log',
+      icon: 'ep:document-copy'
+    }
   }
 ]
 
 const testList: string[] = [
-  '/level',
-  '/level/menu1',
-  '/level/menu1/menu1-1',
-  '/level/menu1/menu1-1/menu1-1-1',
-  '/level/menu1/menu1-2',
-  '/level/menu2'
+  '/admin/goods',
+  '/admin/activity',
+  '/admin/order',
+  '/admin/user',
+  '/admin/log'
 ]
 
 export default [
